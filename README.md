@@ -38,3 +38,17 @@ Establishes the complete dimensional dichotomy for positive integer boxes of fix
 - `IntegralBoxUniqueness.lean` — top-level module re-exporting definitions and proofs.
 - `comparator.json` — `lake comparator` verification contract.
 - `formalization.yaml` — Palomar `v0.4` formalization metadata.
+
+---
+
+## Building and Verifying
+
+```bash
+python3 scripts/check-lean-sources.py
+lake exe cache get
+lake build
+ruby scripts/validate-formalization.rb
+./scripts/verify-comparator.sh
+```
+
+Submissions to Palomar use [https://submit.palomar-registry.org/](https://submit.palomar-registry.org/).
